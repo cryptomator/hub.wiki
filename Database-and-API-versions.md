@@ -13,3 +13,4 @@ This page describes which database and API version was introduced in which versi
 | 1.3.0-beta1 | 14 | 1 |
 | 1.3.0 | 14 | |
 | 1.3.1 | 14 | 2 |
+| 1.3.3 | | 3 |
